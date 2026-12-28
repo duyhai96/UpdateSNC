@@ -2,14 +2,13 @@
 
 Kho luu tru ban cap nhat truc tuyen cho cong cu Snapchat Auto Reg ADB.
 
-- **Phien ban:** v2.1.0
-- **Ngay phat hanh:** 2026-11-14
-- **Tieu de:** Ban cap nhat v2.1.0 - Them FormRegChrome (Dang ky qua Chrome Web) & Menu trung tam 3 phan he
+- **Phien ban:** v2.2.0
+- **Ngay phat hanh:** 2026-12-28
+- **Tieu de:** Ban cap nhat v2.2.0 - Tich hop MiChanger Pro, Suite DB/Export, Kernel Touch Typing, Chuan SIM/Country & Chong lo IP VN
 
 ### Noi dung cap nhat:
-- Bo sung FormRegChrome dang ky Snapchat qua trinh duyet Google Chrome tren dien thoai (accounts.snapchat.com/v2/signup)
-- Tu dong dien First name & Last name theo cau hinh Name tren giao dien
-- Birthday: Click mo menu chon thang random, dien ngay (1-28), dien nam random 1989-2004
-- Username: Sinh theo che do Username nu hoac username mac dinh
-- Password: Tao mat khau ngau nhien manh va tu dong bam Agree and Continue
-- Nang cap Menu trung tam FormMenu voi 3 phan he doc lap (Reg App, Reg Chrome, Login App) kem menu chuyen nhanh tren thanh tieu de
+- Tich hop MiChanger Pro da luong, Suite SQLite Database, Quan ly Name/Username/2FA & Export Data
+- Bo sung che do Go phim an toan tren Reg Acc (Kernel Touch Gboard / Copy & Paste that / ADB Input)
+- Chuan hoa 100% Country/SIM/SDT/GPS/Locale theo quoc gia va co che doi Router cap Proxy + Kill-Switch chong lo IP VN
+- Hoan thien Up Story tu dong chon My Story tren man hinh Post to... va dong bo Snapscore
+- Sua triet de loi lech toa do click chuot Scrcpy va ho tro Ctrl+V Paste chu A Rap / Unicode truc tiep tu ban phim may tinh
