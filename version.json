@@ -1,8 +1,8 @@
 {
-    "version":  "2.2.1",
-    "versionCode":  81,
+    "version":  "2.2.2",
+    "versionCode":  82,
     "releaseDate":  "2026-12-28",
-    "title":  "Ban cap nhat v2.2.0 - Tich hop MiChanger Pro, Suite DB/Export, Kernel Touch Typing, Chuan SIM/Country \u0026 Chong lo IP VN",
+    "title":  "Ban cap nhat v2.2.2 - Toi uu View Scrcpy sieu muot, net 448x800 30fps, chong chap chon \u0026 disconnect",
     "releaseNotes":  "- Tich hop MiChanger Pro da luong, Suite SQLite Database, Quan ly Name/Username/2FA \u0026 Export Data\n- Bo sung che do Go phim an toan tren Reg Acc (Kernel Touch Gboard / Copy \u0026 Paste that / ADB Input)\n- Chuan hoa 100% Country/SIM/SDT/GPS/Locale theo quoc gia va co che doi Router cap Proxy + Kill-Switch chong lo IP VN\n- Hoan thien Up Story tu dong chon My Story tren man hinh Post to... va dong bo Snapscore\n- Sua triet de loi lech toa do click chuot Scrcpy va ho tro Ctrl+V Paste chu A Rap / Unicode truc tiep tu ban phim may tinh",
     "downloadUrl":  "https://raw.githubusercontent.com/duyhai96/UpdateSNC/main/update.zip"
 }
