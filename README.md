@@ -2,7 +2,7 @@
 
 Kho luu tru ban cap nhat truc tuyen cho cong cu Snapchat Auto Reg ADB.
 
-- **Phien ban:** v2.2.0
+- **Phien ban:** v2.2.1
 - **Ngay phat hanh:** 2026-12-28
 - **Tieu de:** Ban cap nhat v2.2.0 - Tich hop MiChanger Pro, Suite DB/Export, Kernel Touch Typing, Chuan SIM/Country & Chong lo IP VN
 

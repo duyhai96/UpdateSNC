@@ -1,6 +1,6 @@
 {
-    "version":  "2.2.0",
-    "versionCode":  80,
+    "version":  "2.2.1",
+    "versionCode":  81,
     "releaseDate":  "2026-12-28",
     "title":  "Ban cap nhat v2.2.0 - Tich hop MiChanger Pro, Suite DB/Export, Kernel Touch Typing, Chuan SIM/Country \u0026 Chong lo IP VN",
     "releaseNotes":  "- Tich hop MiChanger Pro da luong, Suite SQLite Database, Quan ly Name/Username/2FA \u0026 Export Data\n- Bo sung che do Go phim an toan tren Reg Acc (Kernel Touch Gboard / Copy \u0026 Paste that / ADB Input)\n- Chuan hoa 100% Country/SIM/SDT/GPS/Locale theo quoc gia va co che doi Router cap Proxy + Kill-Switch chong lo IP VN\n- Hoan thien Up Story tu dong chon My Story tren man hinh Post to... va dong bo Snapscore\n- Sua triet de loi lech toa do click chuot Scrcpy va ho tro Ctrl+V Paste chu A Rap / Unicode truc tiep tu ban phim may tinh",
