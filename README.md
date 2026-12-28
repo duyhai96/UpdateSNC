@@ -2,13 +2,12 @@
 
 Kho luu tru ban cap nhat truc tuyen cho cong cu Snapchat Auto Reg ADB.
 
-- **Phien ban:** v2.2.2
+- **Phien ban:** v2.3.0
 - **Ngay phat hanh:** 2026-12-28
-- **Tieu de:** Ban cap nhat v2.2.2 - Toi uu View Scrcpy sieu muot, net 448x800 30fps, chong chap chon & disconnect
+- **Tieu de:** Ban cap nhat v2.3.0 - Tich hop Quan ly Profile Camoufox Anti-Detect, Tu dong Login Web sau Reg & Nuoi da luong
 
 ### Noi dung cap nhat:
-- Tich hop MiChanger Pro da luong, Suite SQLite Database, Quan ly Name/Username/2FA & Export Data
-- Bo sung che do Go phim an toan tren Reg Acc (Kernel Touch Gboard / Copy & Paste that / ADB Input)
-- Chuan hoa 100% Country/SIM/SDT/GPS/Locale theo quoc gia va co che doi Router cap Proxy + Kill-Switch chong lo IP VN
-- Hoan thien Up Story tu dong chon My Story tren man hinh Post to... va dong bo Snapscore
-- Sua triet de loi lech toa do click chuot Scrcpy va ho tro Ctrl+V Paste chu A Rap / Unicode truc tiep tu ban phim may tinh
+- Tich hop bang Quan ly Profile trinh duyet Anti-Detect Camoufox (🦊 Camoufox Web) ngay canh MiChanger Pro tren ca Reg Acc va Login 2FA
+- Tu dong tao Profile phan cung rieng & Login sang web.snapchat.com ngay sau khi Reg xong (di qua chinh IP WiFi may vua Reg, tu dien 2FA TOTP hoac tu bam Yes tren dien thoai)
+- Ho tro gan Proxy rieng (ip:port:user:pass) hang loat hoac muon mang WiFi qua USB dien thoai (co Kill-Switch chan lo IP VN)
+- Ho tro Mo Xem truc tiep (Tieng Anh, ti le 100% chuan) va Nuoi ngam giu phien da luong
