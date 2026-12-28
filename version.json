@@ -1,8 +1,8 @@
 {
-    "version":  "2.3.0",
-    "versionCode":  83,
+    "version":  "2.3.1",
+    "versionCode":  84,
     "releaseDate":  "2026-12-28",
-    "title":  "Ban cap nhat v2.3.0 - Tich hop Quan ly Profile Camoufox Anti-Detect, Tu dong Login Web sau Reg \u0026 Nuoi da luong",
-    "releaseNotes":  "- Tich hop bang Quan ly Profile trinh duyet Anti-Detect Camoufox (🦊 Camoufox Web) ngay canh MiChanger Pro tren ca Reg Acc va Login 2FA\n- Tu dong tao Profile phan cung rieng \u0026 Login sang web.snapchat.com ngay sau khi Reg xong (di qua chinh IP WiFi may vua Reg, tu dien 2FA TOTP hoac tu bam Yes tren dien thoai)\n- Ho tro gan Proxy rieng (ip:port:user:pass) hang loat hoac muon mang WiFi qua USB dien thoai (co Kill-Switch chan lo IP VN)\n- Ho tro Mo Xem truc tiep (Tieng Anh, ti le 100% chuan) va Nuoi ngam giu phien da luong",
+    "title":  "Ban cap nhat v2.3.1 - Fix khoi dong Camoufox (UTF-8 Pipe) \u0026 Quan ly Profile Anti-Detect",
+    "releaseNotes":  "- Khac phuc loi treo \u0027Dang khoi dong Camoufox...\u0027 do ma hoa UTF-8 stdout pipe tren Windows va hien thi tien trinh khoi dong chi tiet\n- Tich hop bang Quan ly Profile trinh duyet Anti-Detect Camoufox (🦊 Camoufox Web) ngay canh MiChanger Pro\n- Tu dong tao Profile phan cung rieng \u0026 Login sang web.snapchat.com ngay sau khi Reg xong\n- Ho tro gan Proxy rieng hang loat hoac muon mang WiFi qua USB dien thoai (co Kill-Switch chan lo IP VN)",
     "downloadUrl":  "https://raw.githubusercontent.com/duyhai96/UpdateSNC/main/update.zip"
 }
