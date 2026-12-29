@@ -2,11 +2,10 @@
 
 Kho luu tru ban cap nhat truc tuyen cho cong cu Snapchat Auto Reg ADB.
 
-- **Phien ban:** v2.4.6
-- **Ngay phat hanh:** 2026-12-29
-- **Tieu de:** Ban cap nhat v2.4.6 - Triet tieu 100% loi co bet man hinh May 01, ket phim Ctrl/Alt & lech click View Scrcpy
+- **Phien ban:** v2.4.7
+- **Ngay phat hanh:** 2026-12-30
+- **Tieu de:** Ban cap nhat v2.4.7 - Khac phuc triet de loi den View Scrcpy & giu tron bo sua loi co man/lech click May 01
 
 ### Noi dung cap nhat:
-- Triet tieu nguyen nhan goc lam May 01 bi co bet thanh dai doc 1/3 hoac click nham sang Pinch-to-Zoom khi thao tac: Chan ban phim tat Ctrl/Alt tho vao SDL2, bo tu dong ep phim ve May 01 va doi shortcut-mod sang lsuper+rsuper (chan MOD+f Fullscreen 1920x1080, MOD+g 448x800)
-- Chuyen Scrcpy sang OpenGL 4.6 + Trilinear Mipmap + Borderless + Lock Portrait 0 va xoa vien an WS_THICKFRAME (khop ClientRect 1:1 100% ke ca tren man hinh phu)
-- Tu dong detach AttachThreadInput ngay trong finally va nha toan bo modifier ket khi chuyen may
+- Sua loi den View Scrcpy tren v2.4.6 do --render-driver=opengl goi SDL_RecreateWindow huy HWND va khong composite trong WinForms SetParent: Quay ve Direct3D goc cua SDL2 hien thi sang net 100% tren ca 3 man hinh
+- Giu nguyen toan bo sua loi May 01: Xoa vien an WS_THICKFRAME (ClientRect == WindowRect 1:1 100%, ho tro Zoom muot ma), khoa cung khung hinh Doc (--lock-video-orientation=0), chan ket phim Ctrl/Alt & vo hieu hoa MOD+f Fullscreen
