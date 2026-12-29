@@ -1,8 +1,8 @@
 {
-    "version":  "2.4.5",
-    "versionCode":  98,
+    "version":  "2.4.6",
+    "versionCode":  99,
     "releaseDate":  "2026-12-29",
-    "title":  "Ban cap nhat v2.4.5 - Khac phuc triet de loi lech toa do click chuot \u0026 co man hinh tren View Scrcpy",
-    "releaseNotes":  "- Sua loi Windows gop (coalesce) 2 lenh SWP_ASYNCWINDOWPOS lam SDL2 cua Scrcpy giu nguyen he toa do 448x800 gay click lech icon\n- Chuyen bo dong bo MoveWindow (w-2,h-2) -\u003e delay 35ms -\u003e (w,h) sang Worker Thread kem kiem tra IsHungAppWindow: Vua chinh xac 100% toa do click chuot tren moi may, vua tuyet doi khong bao gio treo UI\n- Bo sung dong bo da nhip sau su kien \u0027texture:\u0027 va tu phuc hoi kich thuoc trong Watchdog",
+    "title":  "Ban cap nhat v2.4.6 - Triet tieu 100% loi co bet man hinh May 01, ket phim Ctrl/Alt \u0026 lech click View Scrcpy",
+    "releaseNotes":  "- Triet tieu nguyen nhan goc lam May 01 bi co bet thanh dai doc 1/3 hoac click nham sang Pinch-to-Zoom khi thao tac: Chan ban phim tat Ctrl/Alt tho vao SDL2, bo tu dong ep phim ve May 01 va doi shortcut-mod sang lsuper+rsuper (chan MOD+f Fullscreen 1920x1080, MOD+g 448x800)\n- Chuyen Scrcpy sang OpenGL 4.6 + Trilinear Mipmap + Borderless + Lock Portrait 0 va xoa vien an WS_THICKFRAME (khop ClientRect 1:1 100% ke ca tren man hinh phu)\n- Tu dong detach AttachThreadInput ngay trong finally va nha toan bo modifier ket khi chuyen may",
     "downloadUrl":  "https://raw.githubusercontent.com/duyhai96/UpdateSNC/main/update.zip"
 }

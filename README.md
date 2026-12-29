@@ -2,11 +2,11 @@
 
 Kho luu tru ban cap nhat truc tuyen cho cong cu Snapchat Auto Reg ADB.
 
-- **Phien ban:** v2.4.5
+- **Phien ban:** v2.4.6
 - **Ngay phat hanh:** 2026-12-29
-- **Tieu de:** Ban cap nhat v2.4.5 - Khac phuc triet de loi lech toa do click chuot & co man hinh tren View Scrcpy
+- **Tieu de:** Ban cap nhat v2.4.6 - Triet tieu 100% loi co bet man hinh May 01, ket phim Ctrl/Alt & lech click View Scrcpy
 
 ### Noi dung cap nhat:
-- Sua loi Windows gop (coalesce) 2 lenh SWP_ASYNCWINDOWPOS lam SDL2 cua Scrcpy giu nguyen he toa do 448x800 gay click lech icon
-- Chuyen bo dong bo MoveWindow (w-2,h-2) -> delay 35ms -> (w,h) sang Worker Thread kem kiem tra IsHungAppWindow: Vua chinh xac 100% toa do click chuot tren moi may, vua tuyet doi khong bao gio treo UI
-- Bo sung dong bo da nhip sau su kien 'texture:' va tu phuc hoi kich thuoc trong Watchdog
+- Triet tieu nguyen nhan goc lam May 01 bi co bet thanh dai doc 1/3 hoac click nham sang Pinch-to-Zoom khi thao tac: Chan ban phim tat Ctrl/Alt tho vao SDL2, bo tu dong ep phim ve May 01 va doi shortcut-mod sang lsuper+rsuper (chan MOD+f Fullscreen 1920x1080, MOD+g 448x800)
+- Chuyen Scrcpy sang OpenGL 4.6 + Trilinear Mipmap + Borderless + Lock Portrait 0 va xoa vien an WS_THICKFRAME (khop ClientRect 1:1 100% ke ca tren man hinh phu)
+- Tu dong detach AttachThreadInput ngay trong finally va nha toan bo modifier ket khi chuyen may
