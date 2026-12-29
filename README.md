@@ -2,10 +2,11 @@
 
 Kho luu tru ban cap nhat truc tuyen cho cong cu Snapchat Auto Reg ADB.
 
-- **Phien ban:** v2.3.4
+- **Phien ban:** v2.3.5
 - **Ngay phat hanh:** 2026-12-29
-- **Tieu de:** Ban cap nhat v2.3.4 - Fix mo giao dien Google Sign-In tren Android 10+ (Login Gmail)
+- **Tieu de:** Ban cap nhat v2.3.5 - Fix treo Bitmoji Create My Avatar & Chan lo tram song di dong / WiFi VN gay Lock acc
 
 ### Noi dung cap nhat:
-- Khac phuc loi khong bat len cua so Google Sign-In tren Android 10+ khi bam Login Gmail trong MiChanger (dung ADD_ACCOUNT_SETTINGS thay vi AccountIntroActivity trong suot)
-- Tu dong dien Password & 2FA qua buoc redirect SSO Snapchat Web tren Camoufox
+- Khac phuc triet de loi treo 'Dang vao Cai dat (Settings)...' tai popup toan man hinh 'Instantly create an avatar' (tu dong dong nut X goc tren trai, khong cuon nham)
+- Chan lo tram song di dong 452 (Vietnamobile/Viettel) qua PhoneStateListener & chan Snapchat quet BSSID WiFi xung quanh tai Viet Nam gay Lock / Vang acc khi dang Reg
+- Tu dong phat hien tuc thi khi acc bi Lock / Vang dang xuat giua chung de sang vong moi ngay khong doi 9 phut

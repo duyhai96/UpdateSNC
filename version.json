@@ -1,8 +1,8 @@
 {
-    "version":  "2.3.4",
-    "versionCode":  87,
+    "version":  "2.3.5",
+    "versionCode":  88,
     "releaseDate":  "2026-12-29",
-    "title":  "Ban cap nhat v2.3.4 - Fix mo giao dien Google Sign-In tren Android 10+ (Login Gmail)",
-    "releaseNotes":  "- Khac phuc loi khong bat len cua so Google Sign-In tren Android 10+ khi bam Login Gmail trong MiChanger (dung ADD_ACCOUNT_SETTINGS thay vi AccountIntroActivity trong suot)\n- Tu dong dien Password \u0026 2FA qua buoc redirect SSO Snapchat Web tren Camoufox",
+    "title":  "Ban cap nhat v2.3.5 - Fix treo Bitmoji Create My Avatar \u0026 Chan lo tram song di dong / WiFi VN gay Lock acc",
+    "releaseNotes":  "- Khac phuc triet de loi treo \u0027Dang vao Cai dat (Settings)...\u0027 tai popup toan man hinh \u0027Instantly create an avatar\u0027 (tu dong dong nut X goc tren trai, khong cuon nham)\n- Chan lo tram song di dong 452 (Vietnamobile/Viettel) qua PhoneStateListener \u0026 chan Snapchat quet BSSID WiFi xung quanh tai Viet Nam gay Lock / Vang acc khi dang Reg\n- Tu dong phat hien tuc thi khi acc bi Lock / Vang dang xuat giua chung de sang vong moi ngay khong doi 9 phut",
     "downloadUrl":  "https://raw.githubusercontent.com/duyhai96/UpdateSNC/main/update.zip"
 }
