@@ -2,11 +2,11 @@
 
 Kho luu tru ban cap nhat truc tuyen cho cong cu Snapchat Auto Reg ADB.
 
-- **Phien ban:** v2.4.3
+- **Phien ban:** v2.4.4
 - **Ngay phat hanh:** 2026-12-29
-- **Tieu de:** Ban cap nhat v2.4.3 - Khac phuc triet de Deadlock treo UI khi chuyen tab Camoufox / nhung Scrcpy
+- **Tieu de:** Ban cap nhat v2.4.4 - Nang cap che do Nuoi Camoufox Web (SSO Cookie Resume + Tuong tac Chat + Dem nguoc truc quan)
 
 ### Noi dung cap nhat:
-- Khac phuc 100% loi treo UI (Deadlock SetWindowPos tren OverlayWindow do InvokeRequired=false khi Handle chua tao bi Worker Thread chiem HWND)
-- Chuyen toan bo thao tac nhung/resize Scrcpy va SyncOverlay sang bat dong bo SWP_ASYNCWINDOWPOS + ShowWindowAsync va bo co WS_EX_CONTROLPARENT
-- An Overlay hieu ung cham khi mo tab Camoufox Web / MiChanger Pro va dua quet ADB du phong sang luong ngam
+- Sua loi che do Nuoi ngam bao nham 'Het phien': Di qua cong SSO Resume de gui cookie __Host-sc-a-auth-session tu dong vao thang giao dien Chat Web va cho du 33s nap WASM
+- Bo sung tuong tac doc Chat tu nhien (mo hop thoai Team Snapchat / My AI, di chuot, giu WebSocket online va lam moi Cookie)
+- Hien thi phan hoi tuc thi tren nut 'Dung' va dem nguoc giay tren cot Tien trinh (mac dinh chay ngam Headless, tich 'Hien cua so' neu muon xem truc tiep)

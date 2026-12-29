@@ -1,8 +1,8 @@
 {
-    "version":  "2.4.3",
-    "versionCode":  96,
+    "version":  "2.4.4",
+    "versionCode":  97,
     "releaseDate":  "2026-12-29",
-    "title":  "Ban cap nhat v2.4.3 - Khac phuc triet de Deadlock treo UI khi chuyen tab Camoufox / nhung Scrcpy",
-    "releaseNotes":  "- Khac phuc 100% loi treo UI (Deadlock SetWindowPos tren OverlayWindow do InvokeRequired=false khi Handle chua tao bi Worker Thread chiem HWND)\n- Chuyen toan bo thao tac nhung/resize Scrcpy va SyncOverlay sang bat dong bo SWP_ASYNCWINDOWPOS + ShowWindowAsync va bo co WS_EX_CONTROLPARENT\n- An Overlay hieu ung cham khi mo tab Camoufox Web / MiChanger Pro va dua quet ADB du phong sang luong ngam",
+    "title":  "Ban cap nhat v2.4.4 - Nang cap che do Nuoi Camoufox Web (SSO Cookie Resume + Tuong tac Chat + Dem nguoc truc quan)",
+    "releaseNotes":  "- Sua loi che do Nuoi ngam bao nham \u0027Het phien\u0027: Di qua cong SSO Resume de gui cookie __Host-sc-a-auth-session tu dong vao thang giao dien Chat Web va cho du 33s nap WASM\n- Bo sung tuong tac doc Chat tu nhien (mo hop thoai Team Snapchat / My AI, di chuot, giu WebSocket online va lam moi Cookie)\n- Hien thi phan hoi tuc thi tren nut \u0027Dung\u0027 va dem nguoc giay tren cot Tien trinh (mac dinh chay ngam Headless, tich \u0027Hien cua so\u0027 neu muon xem truc tiep)",
     "downloadUrl":  "https://raw.githubusercontent.com/duyhai96/UpdateSNC/main/update.zip"
 }
