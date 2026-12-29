@@ -1,8 +1,8 @@
 {
-    "version":  "2.4.0",
-    "versionCode":  93,
+    "version":  "2.4.1",
+    "versionCode":  94,
     "releaseDate":  "2026-12-29",
-    "title":  "Ban cap nhat v2.4.0 - Giao dien Modern Light-Green Farm UI (Tong trang-xanh diu mat \u0026 nut bo tron muot ma)",
-    "releaseNotes":  "- Chuyen toan bo phong cach mau sac sang Modern Light-Green Farm UI (nen trang diu mat, bang tieu de xanh la #69C048, dong xen ke xanh pastel, dong chon xanh duong #2F80ED)\n- Tat ca cac nut bam, the GroupBox, nut Thao tac trong bang va thanh Tab dieu huong duoc bo goc tron Anti-Alias muot ma\n- Giu nguyen 100% bo cuc vi tri va toan bo logic Reg / Login 2FA / MiChanger / Camoufox dang chay on dinh",
+    "title":  "Ban cap nhat v2.4.1 - Ha do choi sang Tong Xam Da Diu Mat (Anti-Glare Slate) \u0026 Them nut chuyen Nen Toi Diu Bo Tron 1 cham",
+    "releaseNotes":  "- Loai bo hoan toan mau trang gat #FFFFFF: Chuyen nen sang Xam Da Diu Mat (#C4CFDC / #DDE4ED), khong con vung trang choi trong bang thiet bi va khung cau hinh\n- Tang tuong phan chu den dam (#111827), viền bang ro net, sua chu \u0027Luu file\u0027 bi mo va giu thanh vien tren cua Dien thoai mau xam den sang trong\n- Bo sung menu \u0027Giao dien\u0027 ngay tren thanh tren cung: Cho phep chuyen tuc thi giua Xam Da Diu Mat va Toi Diu Bo Tron (Dark Farm)",
     "downloadUrl":  "https://raw.githubusercontent.com/duyhai96/UpdateSNC/main/update.zip"
 }
