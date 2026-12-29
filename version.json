@@ -1,8 +1,8 @@
 {
-    "version":  "2.4.7",
-    "versionCode":  100,
+    "version":  "2.4.8",
+    "versionCode":  101,
     "releaseDate":  "2026-12-30",
-    "title":  "Ban cap nhat v2.4.7 - Khac phuc triet de loi den View Scrcpy \u0026 giu tron bo sua loi co man/lech click May 01",
-    "releaseNotes":  "- Sua loi den View Scrcpy tren v2.4.6 do --render-driver=opengl goi SDL_RecreateWindow huy HWND va khong composite trong WinForms SetParent: Quay ve Direct3D goc cua SDL2 hien thi sang net 100% tren ca 3 man hinh\n- Giu nguyen toan bo sua loi May 01: Xoa vien an WS_THICKFRAME (ClientRect == WindowRect 1:1 100%, ho tro Zoom muot ma), khoa cung khung hinh Doc (--lock-video-orientation=0), chan ket phim Ctrl/Alt \u0026 vo hieu hoa MOD+f Fullscreen",
+    "title":  "Ban cap nhat v2.4.8 - Sua triet de loi go ban phim may tinh bi nhan 3 ky tu (chuan xac 1:1)",
+    "releaseNotes":  "- Sua triet de loi go phim so/chu/ky hieu bi nhan 3 ky tu (vi du go \u00271\u0027 ra \u0027111\u0027): Tach bach nhom phim ky tu (chi gui duy nhat 1 lenh WM_CHAR -\u003e SDL_TEXTINPUT, khong gui WM_KEYDOWN tranh SDL_PumpEvents tu sinh KEYCODE + TranslateMessage) va nhom phim dieu huong (Backspace, Enter, Delete, Mui ten)\n- Bo sung chot chan GetMessageTime chong xu ly trung thong diep phim va giu focus on dinh tren ScrcpyContainerPanel",
     "downloadUrl":  "https://raw.githubusercontent.com/duyhai96/UpdateSNC/main/update.zip"
 }
