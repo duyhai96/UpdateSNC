@@ -1,8 +1,8 @@
 {
-    "version":  "2.3.8",
-    "versionCode":  91,
+    "version":  "2.3.9",
+    "versionCode":  92,
     "releaseDate":  "2026-12-29",
-    "title":  "Ban cap nhat v2.3.8 - Fix vao Profile-\u003eSettings 1 cham \u0026 Sua loi lech Build.BRAND vs FINGERPRINT gay SS03/Lock acc",
-    "releaseNotes":  "- Khac phuc triet de loi vao Profile xong bam thoat ra: Phan biet chuan xac Profile that (ke ca khi resource-id bi obfuscate) va bam thang banh rang Settings goc tren phai\n- Phat hien \u0026 sua loi cuc nang trong BuildPropBuilder/DeviceDatabase ghi nham Manufacturer (\u0027HMD Global\u0027, \u0027Google\u0027, \u0027Xiaomi\u0027) đe len Brand (\u0027Nokia\u0027, \u0027google\u0027, \u0027Redmi\u0027) lam lech Build.FINGERPRINT gay SS03/Lock acc\n- An development_settings_enabled=0, bo sung Verified Boot green va uu tien Xac thuc Email truoc khi Bat 2FA",
+    "title":  "Ban cap nhat v2.3.9 - Hoan tat Camoufox Web (Next -\u003e Skip -\u003e Luu Cookie \u0026 Dong) + Fix Up Story (Share to Public Story)",
+    "releaseNotes":  "- Camoufox Web: Nhan dien chuan trang www.snapchat.com/web/, tu dong bam Next (Welcome to Snapchat for Web) -\u003e bam Skip (Add your best friends) -\u003e vao man hinh Chat Web, luu Cookie \u0026 tu dong dong trinh duyet de chay tiep luong Reg moi\n- Khac phuc triet de loi NS_BINDING_ABORTED khi chuyen trang SSO tren Camoufox va khong bao gio treo luong Reg 300s o cua so trinh duyet\n- Up Story: Tu dong bam nut \u0027Share\u0027 xac nhan popup \u0027Share to Public Story?\u0027 va bam Send hoan tat dang Story",
     "downloadUrl":  "https://raw.githubusercontent.com/duyhai96/UpdateSNC/main/update.zip"
 }
