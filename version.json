@@ -1,8 +1,8 @@
 {
-    "version":  "2.4.8",
-    "versionCode":  101,
+    "version":  "2.4.9",
+    "versionCode":  102,
     "releaseDate":  "2026-12-30",
-    "title":  "Ban cap nhat v2.4.8 - Sua triet de loi go ban phim may tinh bi nhan 3 ky tu (chuan xac 1:1)",
-    "releaseNotes":  "- Sua triet de loi go phim so/chu/ky hieu bi nhan 3 ky tu (vi du go \u00271\u0027 ra \u0027111\u0027): Tach bach nhom phim ky tu (chi gui duy nhat 1 lenh WM_CHAR -\u003e SDL_TEXTINPUT, khong gui WM_KEYDOWN tranh SDL_PumpEvents tu sinh KEYCODE + TranslateMessage) va nhom phim dieu huong (Backspace, Enter, Delete, Mui ten)\n- Bo sung chot chan GetMessageTime chong xu ly trung thong diep phim va giu focus on dinh tren ScrcpyContainerPanel",
+    "title":  "Ban cap nhat v2.4.9 - Go phim 1:1, xoa trung Package Manager \u0026 Deep Wipe sach 100% khi Change Device",
+    "releaseNotes":  "- Sua loi lap doi danh sach package trong Package Manager (bo khoi tao mac dinh trong constructor cua PackageConfigModel \u0026 tu dong khu trung Distinct)\n- Deep Wipe sach 100% khi Change Device: Bat buoc doi TWRP giai ma xong phan vung /data (FBE) truoc khi Wipe, nang timeout pm clear len 15s cho app lon (TikTok Pro), xoa sach AccountManager DB, SSAID, WebView, MediaStore, Android/media va file rac tren /sdcard\n- Dam bao go ban phim may tinh chuan 1:1 va cap nhat online tuc thi khong bi CDN cache",
     "downloadUrl":  "https://raw.githubusercontent.com/duyhai96/UpdateSNC/main/update.zip"
 }

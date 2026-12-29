@@ -2,10 +2,11 @@
 
 Kho luu tru ban cap nhat truc tuyen cho cong cu Snapchat Auto Reg ADB.
 
-- **Phien ban:** v2.4.8
+- **Phien ban:** v2.4.9
 - **Ngay phat hanh:** 2026-12-30
-- **Tieu de:** Ban cap nhat v2.4.8 - Sua triet de loi go ban phim may tinh bi nhan 3 ky tu (chuan xac 1:1)
+- **Tieu de:** Ban cap nhat v2.4.9 - Go phim 1:1, xoa trung Package Manager & Deep Wipe sach 100% khi Change Device
 
 ### Noi dung cap nhat:
-- Sua triet de loi go phim so/chu/ky hieu bi nhan 3 ky tu (vi du go '1' ra '111'): Tach bach nhom phim ky tu (chi gui duy nhat 1 lenh WM_CHAR -> SDL_TEXTINPUT, khong gui WM_KEYDOWN tranh SDL_PumpEvents tu sinh KEYCODE + TranslateMessage) va nhom phim dieu huong (Backspace, Enter, Delete, Mui ten)
-- Bo sung chot chan GetMessageTime chong xu ly trung thong diep phim va giu focus on dinh tren ScrcpyContainerPanel
+- Sua loi lap doi danh sach package trong Package Manager (bo khoi tao mac dinh trong constructor cua PackageConfigModel & tu dong khu trung Distinct)
+- Deep Wipe sach 100% khi Change Device: Bat buoc doi TWRP giai ma xong phan vung /data (FBE) truoc khi Wipe, nang timeout pm clear len 15s cho app lon (TikTok Pro), xoa sach AccountManager DB, SSAID, WebView, MediaStore, Android/media va file rac tren /sdcard
+- Dam bao go ban phim may tinh chuan 1:1 va cap nhat online tuc thi khong bi CDN cache
