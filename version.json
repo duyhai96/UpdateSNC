@@ -1,8 +1,8 @@
 {
-    "version":  "2.3.6",
-    "versionCode":  89,
+    "version":  "2.3.7",
+    "versionCode":  90,
     "releaseDate":  "2026-12-29",
-    "title":  "Ban cap nhat v2.3.6 - Khoa triet de toan bo Quet ngam WiFi/BLE \u0026 Tu choi Popup Vi tri (Reg + Login)",
-    "releaseNotes":  "- Khoa wifi_scan_always_enabled=0, ble_scan_always_enabled=0, location_mode=0 ngay trong TWRP va truoc moi phien Reg/Login\n- Tu dong bam Tu choi (Deny) neu Snapchat bat popup xin quyen Vi tri / Thiet bi lan can (khong cho cap lai quyen quet BSSID WiFi Viet Nam)\n- Ngat ang-ten song di dong 452 \u0026 fix treo popup Bitmoji Create My Avatar",
+    "title":  "Ban cap nhat v2.3.7 - Tu dong cap quyen Contacts \u0026 Phone (bo qua Get Started) nhung van khoa kin Vi tri \u0026 Quet WiFi",
+    "releaseNotes":  "- Cap san quyen READ_CONTACTS \u0026 READ_PHONE_STATE (va du phong tu bam Get Started -\u003e Continue -\u003e Allow) de khong phai bam tay 3 popup dau khi Sign Up\n- Van giu nguyen 100% co che khoa kin ACCESS_FINE_LOCATION / ACCESS_COARSE_LOCATION / WIFI_SCAN va ngat ang-ten song di dong 452 Viet Nam",
     "downloadUrl":  "https://raw.githubusercontent.com/duyhai96/UpdateSNC/main/update.zip"
 }
