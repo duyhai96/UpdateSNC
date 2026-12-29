@@ -1,8 +1,8 @@
 {
-    "version":  "2.3.7",
-    "versionCode":  90,
+    "version":  "2.3.8",
+    "versionCode":  91,
     "releaseDate":  "2026-12-29",
-    "title":  "Ban cap nhat v2.3.7 - Tu dong cap quyen Contacts \u0026 Phone (bo qua Get Started) nhung van khoa kin Vi tri \u0026 Quet WiFi",
-    "releaseNotes":  "- Cap san quyen READ_CONTACTS \u0026 READ_PHONE_STATE (va du phong tu bam Get Started -\u003e Continue -\u003e Allow) de khong phai bam tay 3 popup dau khi Sign Up\n- Van giu nguyen 100% co che khoa kin ACCESS_FINE_LOCATION / ACCESS_COARSE_LOCATION / WIFI_SCAN va ngat ang-ten song di dong 452 Viet Nam",
+    "title":  "Ban cap nhat v2.3.8 - Fix vao Profile-\u003eSettings 1 cham \u0026 Sua loi lech Build.BRAND vs FINGERPRINT gay SS03/Lock acc",
+    "releaseNotes":  "- Khac phuc triet de loi vao Profile xong bam thoat ra: Phan biet chuan xac Profile that (ke ca khi resource-id bi obfuscate) va bam thang banh rang Settings goc tren phai\n- Phat hien \u0026 sua loi cuc nang trong BuildPropBuilder/DeviceDatabase ghi nham Manufacturer (\u0027HMD Global\u0027, \u0027Google\u0027, \u0027Xiaomi\u0027) đe len Brand (\u0027Nokia\u0027, \u0027google\u0027, \u0027Redmi\u0027) lam lech Build.FINGERPRINT gay SS03/Lock acc\n- An development_settings_enabled=0, bo sung Verified Boot green va uu tien Xac thuc Email truoc khi Bat 2FA",
     "downloadUrl":  "https://raw.githubusercontent.com/duyhai96/UpdateSNC/main/update.zip"
 }
