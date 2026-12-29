@@ -1,8 +1,8 @@
 {
-    "version":  "2.3.2",
-    "versionCode":  85,
+    "version":  "2.3.3",
+    "versionCode":  86,
     "releaseDate":  "2026-12-29",
-    "title":  "Ban cap nhat v2.3.2 - Hoan thien Auto Login Gmail MiChanger \u0026 Toi uu Login SSO Camoufox",
-    "releaseNotes":  "- Hoan thien luong Auto Login Gmail trong MiChanger Pro (tu dong mo Google Sign-In, nhap Email|Password|Recovery/BackupCode, dong y dieu khoan GMS moi \u0026 cu)\n- Toi uu Camoufox Web: Chuyen thang trang SSO Snapchat, go phim tu nhien, giu cua so khi Snapchat hoi CAPTCHA de xac nhan va tu copy Password/2FA OTP nhanh",
+    "title":  "Ban cap nhat v2.3.3 - Tu dong dien Password \u0026 2FA qua buoc redirect SSO Snapchat Web",
+    "releaseNotes":  "- Khac phuc loi dung som khi Snapchat SSO chuyen huong 1s qua /v2/captcha sang /v2/password: Tu dong dien Password + Ma 2FA TOTP 6 so hoan chinh va luu Cookie\n- Hoan thien Auto Login Gmail tren MiChanger Pro (GMS moi \u0026 cu)",
     "downloadUrl":  "https://raw.githubusercontent.com/duyhai96/UpdateSNC/main/update.zip"
 }
