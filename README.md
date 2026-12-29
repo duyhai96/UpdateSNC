@@ -2,11 +2,11 @@
 
 Kho luu tru ban cap nhat truc tuyen cho cong cu Snapchat Auto Reg ADB.
 
-- **Phien ban:** v2.4.4
+- **Phien ban:** v2.4.5
 - **Ngay phat hanh:** 2026-12-29
-- **Tieu de:** Ban cap nhat v2.4.4 - Nang cap che do Nuoi Camoufox Web (SSO Cookie Resume + Tuong tac Chat + Dem nguoc truc quan)
+- **Tieu de:** Ban cap nhat v2.4.5 - Khac phuc triet de loi lech toa do click chuot & co man hinh tren View Scrcpy
 
 ### Noi dung cap nhat:
-- Sua loi che do Nuoi ngam bao nham 'Het phien': Di qua cong SSO Resume de gui cookie __Host-sc-a-auth-session tu dong vao thang giao dien Chat Web va cho du 33s nap WASM
-- Bo sung tuong tac doc Chat tu nhien (mo hop thoai Team Snapchat / My AI, di chuot, giu WebSocket online va lam moi Cookie)
-- Hien thi phan hoi tuc thi tren nut 'Dung' va dem nguoc giay tren cot Tien trinh (mac dinh chay ngam Headless, tich 'Hien cua so' neu muon xem truc tiep)
+- Sua loi Windows gop (coalesce) 2 lenh SWP_ASYNCWINDOWPOS lam SDL2 cua Scrcpy giu nguyen he toa do 448x800 gay click lech icon
+- Chuyen bo dong bo MoveWindow (w-2,h-2) -> delay 35ms -> (w,h) sang Worker Thread kem kiem tra IsHungAppWindow: Vua chinh xac 100% toa do click chuot tren moi may, vua tuyet doi khong bao gio treo UI
+- Bo sung dong bo da nhip sau su kien 'texture:' va tu phuc hoi kich thuoc trong Watchdog

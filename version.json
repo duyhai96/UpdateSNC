@@ -1,8 +1,8 @@
 {
-    "version":  "2.4.4",
-    "versionCode":  97,
+    "version":  "2.4.5",
+    "versionCode":  98,
     "releaseDate":  "2026-12-29",
-    "title":  "Ban cap nhat v2.4.4 - Nang cap che do Nuoi Camoufox Web (SSO Cookie Resume + Tuong tac Chat + Dem nguoc truc quan)",
-    "releaseNotes":  "- Sua loi che do Nuoi ngam bao nham \u0027Het phien\u0027: Di qua cong SSO Resume de gui cookie __Host-sc-a-auth-session tu dong vao thang giao dien Chat Web va cho du 33s nap WASM\n- Bo sung tuong tac doc Chat tu nhien (mo hop thoai Team Snapchat / My AI, di chuot, giu WebSocket online va lam moi Cookie)\n- Hien thi phan hoi tuc thi tren nut \u0027Dung\u0027 va dem nguoc giay tren cot Tien trinh (mac dinh chay ngam Headless, tich \u0027Hien cua so\u0027 neu muon xem truc tiep)",
+    "title":  "Ban cap nhat v2.4.5 - Khac phuc triet de loi lech toa do click chuot \u0026 co man hinh tren View Scrcpy",
+    "releaseNotes":  "- Sua loi Windows gop (coalesce) 2 lenh SWP_ASYNCWINDOWPOS lam SDL2 cua Scrcpy giu nguyen he toa do 448x800 gay click lech icon\n- Chuyen bo dong bo MoveWindow (w-2,h-2) -\u003e delay 35ms -\u003e (w,h) sang Worker Thread kem kiem tra IsHungAppWindow: Vua chinh xac 100% toa do click chuot tren moi may, vua tuyet doi khong bao gio treo UI\n- Bo sung dong bo da nhip sau su kien \u0027texture:\u0027 va tu phuc hoi kich thuoc trong Watchdog",
     "downloadUrl":  "https://raw.githubusercontent.com/duyhai96/UpdateSNC/main/update.zip"
 }
