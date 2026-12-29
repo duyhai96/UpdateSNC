@@ -2,11 +2,11 @@
 
 Kho luu tru ban cap nhat truc tuyen cho cong cu Snapchat Auto Reg ADB.
 
-- **Phien ban:** v2.3.5
+- **Phien ban:** v2.3.6
 - **Ngay phat hanh:** 2026-12-29
-- **Tieu de:** Ban cap nhat v2.3.5 - Fix treo Bitmoji Create My Avatar & Chan lo tram song di dong / WiFi VN gay Lock acc
+- **Tieu de:** Ban cap nhat v2.3.6 - Khoa triet de toan bo Quet ngam WiFi/BLE & Tu choi Popup Vi tri (Reg + Login)
 
 ### Noi dung cap nhat:
-- Khac phuc triet de loi treo 'Dang vao Cai dat (Settings)...' tai popup toan man hinh 'Instantly create an avatar' (tu dong dong nut X goc tren trai, khong cuon nham)
-- Chan lo tram song di dong 452 (Vietnamobile/Viettel) qua PhoneStateListener & chan Snapchat quet BSSID WiFi xung quanh tai Viet Nam gay Lock / Vang acc khi dang Reg
-- Tu dong phat hien tuc thi khi acc bi Lock / Vang dang xuat giua chung de sang vong moi ngay khong doi 9 phut
+- Khoa wifi_scan_always_enabled=0, ble_scan_always_enabled=0, location_mode=0 ngay trong TWRP va truoc moi phien Reg/Login
+- Tu dong bam Tu choi (Deny) neu Snapchat bat popup xin quyen Vi tri / Thiet bi lan can (khong cho cap lai quyen quet BSSID WiFi Viet Nam)
+- Ngat ang-ten song di dong 452 & fix treo popup Bitmoji Create My Avatar
