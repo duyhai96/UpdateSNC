@@ -1,8 +1,8 @@
 {
-    "version":  "2.3.9",
-    "versionCode":  92,
+    "version":  "2.4.0",
+    "versionCode":  93,
     "releaseDate":  "2026-12-29",
-    "title":  "Ban cap nhat v2.3.9 - Hoan tat Camoufox Web (Next -\u003e Skip -\u003e Luu Cookie \u0026 Dong) + Fix Up Story (Share to Public Story)",
-    "releaseNotes":  "- Camoufox Web: Nhan dien chuan trang www.snapchat.com/web/, tu dong bam Next (Welcome to Snapchat for Web) -\u003e bam Skip (Add your best friends) -\u003e vao man hinh Chat Web, luu Cookie \u0026 tu dong dong trinh duyet de chay tiep luong Reg moi\n- Khac phuc triet de loi NS_BINDING_ABORTED khi chuyen trang SSO tren Camoufox va khong bao gio treo luong Reg 300s o cua so trinh duyet\n- Up Story: Tu dong bam nut \u0027Share\u0027 xac nhan popup \u0027Share to Public Story?\u0027 va bam Send hoan tat dang Story",
+    "title":  "Ban cap nhat v2.4.0 - Giao dien Modern Light-Green Farm UI (Tong trang-xanh diu mat \u0026 nut bo tron muot ma)",
+    "releaseNotes":  "- Chuyen toan bo phong cach mau sac sang Modern Light-Green Farm UI (nen trang diu mat, bang tieu de xanh la #69C048, dong xen ke xanh pastel, dong chon xanh duong #2F80ED)\n- Tat ca cac nut bam, the GroupBox, nut Thao tac trong bang va thanh Tab dieu huong duoc bo goc tron Anti-Alias muot ma\n- Giu nguyen 100% bo cuc vi tri va toan bo logic Reg / Login 2FA / MiChanger / Camoufox dang chay on dinh",
     "downloadUrl":  "https://raw.githubusercontent.com/duyhai96/UpdateSNC/main/update.zip"
 }

@@ -2,11 +2,11 @@
 
 Kho luu tru ban cap nhat truc tuyen cho cong cu Snapchat Auto Reg ADB.
 
-- **Phien ban:** v2.3.9
+- **Phien ban:** v2.4.0
 - **Ngay phat hanh:** 2026-12-29
-- **Tieu de:** Ban cap nhat v2.3.9 - Hoan tat Camoufox Web (Next -> Skip -> Luu Cookie & Dong) + Fix Up Story (Share to Public Story)
+- **Tieu de:** Ban cap nhat v2.4.0 - Giao dien Modern Light-Green Farm UI (Tong trang-xanh diu mat & nut bo tron muot ma)
 
 ### Noi dung cap nhat:
-- Camoufox Web: Nhan dien chuan trang www.snapchat.com/web/, tu dong bam Next (Welcome to Snapchat for Web) -> bam Skip (Add your best friends) -> vao man hinh Chat Web, luu Cookie & tu dong dong trinh duyet de chay tiep luong Reg moi
-- Khac phuc triet de loi NS_BINDING_ABORTED khi chuyen trang SSO tren Camoufox va khong bao gio treo luong Reg 300s o cua so trinh duyet
-- Up Story: Tu dong bam nut 'Share' xac nhan popup 'Share to Public Story?' va bam Send hoan tat dang Story
+- Chuyen toan bo phong cach mau sac sang Modern Light-Green Farm UI (nen trang diu mat, bang tieu de xanh la #69C048, dong xen ke xanh pastel, dong chon xanh duong #2F80ED)
+- Tat ca cac nut bam, the GroupBox, nut Thao tac trong bang va thanh Tab dieu huong duoc bo goc tron Anti-Alias muot ma
+- Giu nguyen 100% bo cuc vi tri va toan bo logic Reg / Login 2FA / MiChanger / Camoufox dang chay on dinh
