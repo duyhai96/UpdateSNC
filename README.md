@@ -2,11 +2,11 @@
 
 Kho luu tru ban cap nhat truc tuyen cho cong cu Snapchat Auto Reg ADB.
 
-- **Phien ban:** v2.4.2
+- **Phien ban:** v2.4.3
 - **Ngay phat hanh:** 2026-12-29
-- **Tieu de:** Ban cap nhat v2.4.2 - Fix dong den Status tren bang Thiet Bi & Fix Camoufox bao CAPTCHA/Verify som dong cua so
+- **Tieu de:** Ban cap nhat v2.4.3 - Khac phuc triet de Deadlock treo UI khi chuyen tab Camoufox / nhung Scrcpy
 
 ### Noi dung cap nhat:
-- Khac phuc triet de loi dong thiet bi bi to nen den (#282828) sau buoc nhay canh bao lam chu Status khong nhin thay
-- Camoufox Web: Bo dem false-positive 6 giay tren /v2/captcha (cho phep trang SSO tai qua mang DT sang /v2/password), di thang SSO + Referer chuan va loc GPU cu
-- Khi bat 'Hien Web' ma gap Verify that: Giu cua so cho ban bam Verify xong tu dong dien tiep Password -> 2FA -> Next -> Skip -> Luu Cookie & Tu dong dong (hoac bam X dong de qua luot moi)
+- Khac phuc 100% loi treo UI (Deadlock SetWindowPos tren OverlayWindow do InvokeRequired=false khi Handle chua tao bi Worker Thread chiem HWND)
+- Chuyen toan bo thao tac nhung/resize Scrcpy va SyncOverlay sang bat dong bo SWP_ASYNCWINDOWPOS + ShowWindowAsync va bo co WS_EX_CONTROLPARENT
+- An Overlay hieu ung cham khi mo tab Camoufox Web / MiChanger Pro va dua quet ADB du phong sang luong ngam
