@@ -1,8 +1,8 @@
 {
-    "version":  "2.4.1",
-    "versionCode":  94,
+    "version":  "2.4.2",
+    "versionCode":  95,
     "releaseDate":  "2026-12-29",
-    "title":  "Ban cap nhat v2.4.1 - Ha do choi sang Tong Xam Da Diu Mat (Anti-Glare Slate) \u0026 Them nut chuyen Nen Toi Diu Bo Tron 1 cham",
-    "releaseNotes":  "- Loai bo hoan toan mau trang gat #FFFFFF: Chuyen nen sang Xam Da Diu Mat (#C4CFDC / #DDE4ED), khong con vung trang choi trong bang thiet bi va khung cau hinh\n- Tang tuong phan chu den dam (#111827), viền bang ro net, sua chu \u0027Luu file\u0027 bi mo va giu thanh vien tren cua Dien thoai mau xam den sang trong\n- Bo sung menu \u0027Giao dien\u0027 ngay tren thanh tren cung: Cho phep chuyen tuc thi giua Xam Da Diu Mat va Toi Diu Bo Tron (Dark Farm)",
+    "title":  "Ban cap nhat v2.4.2 - Fix dong den Status tren bang Thiet Bi \u0026 Fix Camoufox bao CAPTCHA/Verify som dong cua so",
+    "releaseNotes":  "- Khac phuc triet de loi dong thiet bi bi to nen den (#282828) sau buoc nhay canh bao lam chu Status khong nhin thay\n- Camoufox Web: Bo dem false-positive 6 giay tren /v2/captcha (cho phep trang SSO tai qua mang DT sang /v2/password), di thang SSO + Referer chuan va loc GPU cu\n- Khi bat \u0027Hien Web\u0027 ma gap Verify that: Giu cua so cho ban bam Verify xong tu dong dien tiep Password -\u003e 2FA -\u003e Next -\u003e Skip -\u003e Luu Cookie \u0026 Tu dong dong (hoac bam X dong de qua luot moi)",
     "downloadUrl":  "https://raw.githubusercontent.com/duyhai96/UpdateSNC/main/update.zip"
 }
