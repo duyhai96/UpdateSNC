@@ -1,8 +1,8 @@
 {
-    "version":  "2.5.0",
-    "versionCode":  103,
+    "version":  "2.5.1",
+    "versionCode":  104,
     "releaseDate":  "2026-12-30",
-    "title":  "Ban cap nhat v2.5.0 - Tang toc View Scrcpy sieu toc (\u003c1s) qua ADB Socket :5037 \u0026 Track-Devices thoi gian thuc",
-    "releaseNotes":  "- Tang toc quet thiet bi tu 5-7 giay xuong 0.3ms bang giao tiep TCP Socket truc tiep 127.0.0.1:5037 (000Chost:devices) va giu song ADB Daemon xuyen phien (BREAKAWAY_OK)\n- Lang nghe su kien cam cap USB / Reboot xong thoi gian thuc (\u003c2ms) qua luong 0012host:track-devices, bat View ngay lap tuc khong doi chu ky 3s-10s\n- Cat bo 450ms delay chet + giam chu ky bat cua so Scrcpy xuong 15ms + loai bo tranh chap Zygote khi mo View \u0026 dong bo MiChanger Pro tu dong mo lai View ngay khi boot xong",
+    "title":  "Ban cap nhat v2.5.1 - Khung View tran vien 100% (khong con vien den tren/duoi), thu gon thanh USB \u0026 triet tieu nhay khung",
+    "releaseNotes":  "- Triet tieu 100% hien tuong nhay phong to/thu nho khi mo View (loai bo nhip co gian w-2,h-2 va 7 vong Resize lap lai)\n- Thiet ke khung View tran vien chuan ty le man hinh dien thoai 9:16 (234x416 -\u003e 0px vien den tren va duoi, rong va net hon +16.5%)\n- Thu gon thanh tieu de ID/USB sieu manh (18px thay vi 28px) va vien mong 2px tinh te",
     "downloadUrl":  "https://raw.githubusercontent.com/duyhai96/UpdateSNC/main/update.zip"
 }
