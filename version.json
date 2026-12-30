@@ -1,8 +1,8 @@
 {
-    "version":  "2.4.9",
-    "versionCode":  102,
+    "version":  "2.5.0",
+    "versionCode":  103,
     "releaseDate":  "2026-12-30",
-    "title":  "Ban cap nhat v2.4.9 - Go phim 1:1, xoa trung Package Manager \u0026 Deep Wipe sach 100% khi Change Device",
-    "releaseNotes":  "- Sua loi lap doi danh sach package trong Package Manager (bo khoi tao mac dinh trong constructor cua PackageConfigModel \u0026 tu dong khu trung Distinct)\n- Deep Wipe sach 100% khi Change Device: Bat buoc doi TWRP giai ma xong phan vung /data (FBE) truoc khi Wipe, nang timeout pm clear len 15s cho app lon (TikTok Pro), xoa sach AccountManager DB, SSAID, WebView, MediaStore, Android/media va file rac tren /sdcard\n- Dam bao go ban phim may tinh chuan 1:1 va cap nhat online tuc thi khong bi CDN cache",
+    "title":  "Ban cap nhat v2.5.0 - Tang toc View Scrcpy sieu toc (\u003c1s) qua ADB Socket :5037 \u0026 Track-Devices thoi gian thuc",
+    "releaseNotes":  "- Tang toc quet thiet bi tu 5-7 giay xuong 0.3ms bang giao tiep TCP Socket truc tiep 127.0.0.1:5037 (000Chost:devices) va giu song ADB Daemon xuyen phien (BREAKAWAY_OK)\n- Lang nghe su kien cam cap USB / Reboot xong thoi gian thuc (\u003c2ms) qua luong 0012host:track-devices, bat View ngay lap tuc khong doi chu ky 3s-10s\n- Cat bo 450ms delay chet + giam chu ky bat cua so Scrcpy xuong 15ms + loai bo tranh chap Zygote khi mo View \u0026 dong bo MiChanger Pro tu dong mo lai View ngay khi boot xong",
     "downloadUrl":  "https://raw.githubusercontent.com/duyhai96/UpdateSNC/main/update.zip"
 }
